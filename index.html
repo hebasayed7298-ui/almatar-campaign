@@ -1,0 +1,108 @@
+<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+<title>almatar campaign case study</title>
+<meta name="claude:search" content="Interactive social media campaign case study for the almatar travel app. Open posts full size, filter them, switch key visuals, explore the post layout and load suitcases on a scale.">
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+Bhaijaan+2:wght@500;700;800&display=swap">
+<style>
+/* layout: full-width colour bands, each with one thing to touch */
+:root{color-scheme:dark;--night:#12163a;--navy:#2d3361;--coral:#ec5f78;--sun:#f6c945;--violet:#6e5bb0;--cloud:#f7f4ee;--f:'Baloo Bhaijaan 2',system-ui,sans-serif}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--night);color:var(--cloud);font:500 17px/1.6 var(--f);overflow-x:hidden}
+img{display:block;max-width:100%}button{font:inherit;cursor:pointer;border:0;color:inherit;background:none;padding:0}
+:focus-visible{outline:3px solid var(--sun);outline-offset:3px}
+section{position:relative;overflow:hidden;padding-block:72px 110px}.in{max-width:1160px;margin:auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+h2{font-size:clamp(34px,6vw,68px);line-height:1.08;margin:0 0 8px;font-weight:800}.lead{margin:0 0 32px;max-width:52ch}
+.wave{position:absolute;left:0;bottom:-1px;width:200%;height:46px;animation:drift 6s linear infinite;pointer-events:none}@keyframes drift{to{transform:translateX(-25%)}}
+.hero{position:relative;overflow:hidden}.hero img{width:100%;transition:transform .4s ease-out}
+.plane{position:absolute;width:clamp(22px,3vw,44px);fill:var(--coral);left:0;top:0;offset-path:path('M-40 60 C200 0 350 120 600 40 S1100 20 2000 80');animation:fly 9s linear infinite}@keyframes fly{to{offset-distance:100%}}
+.pills{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:26px}.pills button{padding:8px 22px;border-radius:99px;background:#ffffff1c;font-weight:700}
+.pills button[aria-pressed=true]{background:var(--coral);color:#fff}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:20px}
+.card{border-radius:20px;overflow:hidden;transition:transform .2s,box-shadow .2s;cursor:zoom-in}.card:hover{transform:translateY(-10px) rotate(-1deg);box-shadow:0 24px 40px #0007}
+.stage{border-radius:24px;overflow:hidden;cursor:zoom-in;width:100%;display:block}.stage img{width:100%;animation:fade .5s}@keyframes fade{from{opacity:.2;transform:scale(1.03)}}
+.anat{display:grid;grid-template-columns:minmax(0,420px) minmax(0,1fr);gap:40px;align-items:center}
+.post{position:relative;border-radius:20px;overflow:hidden;aspect-ratio:4/5}.post img{width:100%}
+.spot{position:absolute;outline:4px solid var(--sun);border-radius:10px;box-shadow:0 0 0 2000px #000b;transition:all .45s;pointer-events:none}
+.layers{display:grid;gap:12px}.layers button{text-align:left;padding:14px 22px;border-radius:18px;background:#ffffff14;color:var(--navy)}
+#anatomy{background:var(--cloud);color:var(--navy)}.layers button{background:#2d33610f}.layers button b{display:block;font-size:24px}.layers button[aria-pressed=true]{background:var(--navy);color:var(--cloud)}
+.scalebox{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:40px;align-items:end}
+.bags{height:300px;display:flex;flex-direction:column-reverse;align-items:center;gap:6px;border-bottom:16px solid #b9bfd6;border-radius:0 0 8px 8px}
+.bag{height:62px;border-radius:14px;position:relative;animation:drop .35s cubic-bezier(.3,1.6,.6,1)}@keyframes drop{from{transform:translateY(-80px);opacity:0}}
+.bag:before{content:"";position:absolute;left:38%;right:38%;top:14px;height:9px;border-radius:9px;background:#0005}
+.lcd{font-size:64px;font-weight:800;color:#ff4b55;background:#10101c;border-radius:16px;text-align:center;font-variant-numeric:tabular-nums;margin-bottom:16px;direction:ltr}
+.btn{padding:12px 30px;border-radius:99px;background:var(--sun);color:var(--navy);font-weight:800}.btn.alt{background:#ffffff1c;color:var(--cloud)}
+.msg{min-height:240px;display:grid;place-items:center}.msg img{width:min(100%,360px);animation:drop .5s}
+.words{display:flex;flex-wrap:wrap;gap:24px;justify-content:center}.words button{width:min(100%,320px);transition:transform .2s}.words button:hover{transform:scale(1.08) rotate(2deg)}
+.phone{width:min(100%,360px);margin:auto;background:#0d0f24;padding:12px;border-radius:50px;box-shadow:0 30px 60px #0007}
+.scr{height:620px;overflow-y:auto;border-radius:38px;background:#fff;scrollbar-width:none}.scr button{display:block;width:100%;margin-bottom:12px}.scr header{color:var(--navy);font-weight:800;padding:22px 22px 10px}
+.sws{display:flex;flex-wrap:wrap;gap:12px}.sws button{flex:1 1 150px;height:170px;border-radius:22px;display:flex;flex-direction:column;justify-content:end;align-items:start;padding:18px;font-weight:700;transition:transform .2s}.sws button:hover{transform:translateY(-12px)}
+dialog{border:0;padding:0;background:transparent;color:var(--cloud);max-width:min(96vw,1200px);max-height:96dvh;overflow:visible}dialog::backdrop{background:#080a1ee8}
+dialog img{max-height:80dvh;max-width:94vw;margin:auto;border-radius:16px;animation:fade .3s}
+.ctl{display:flex;justify-content:center;gap:12px;margin-top:14px;flex-wrap:wrap}
+@media(max-width:760px){.anat{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+</style>
+
+<div class="hero" id="hero"><img src="img/cover.jpg" alt="Travel made effortless, creative advertising campaign"></div>
+
+<section id="work" style="background:var(--navy)"><div class="in">
+<h2>The full set</h2><p class="lead">دوسي على أي بوست علشان يتفتح. Click a post to open it.</p>
+<div class="pills" id="filters"></div><div class="grid" id="grid"></div></div></section>
+
+<section id="kvs"><div class="in"><h2>Three key visuals</h2><p class="lead">The logo curve opens into a new place. Pick one.</p>
+<div class="pills" id="kvtabs"></div><button class="stage" id="stage" aria-label="Open key visual"><img id="kvimg" src="img/kv1.jpg" alt="Key visual"></button></div></section>
+
+<section id="anatomy"><div class="in"><h2>Anatomy of a post</h2><p class="lead">Four fixed layers. Tap one to find it on the post.</p>
+<div class="anat"><div class="post"><img src="img/confirm.jpg" alt="Booking confirmed post"><div class="spot" id="spot"></div></div><div class="layers" id="layers"></div></div></div></section>
+
+<section id="scale" style="background:var(--violet)"><div class="in"><h2>Weigh your bags</h2><p class="lead">ضيفي شنط على الميزان وشوفي المطار هيقول إيه.</p>
+<div class="scalebox"><div><div class="lcd" id="lcd">0.00 kg</div><div class="bags" id="bags"></div><div class="ctl"><button class="btn" id="add">Add a bag</button><button class="btn alt" id="reset">Empty the scale</button></div></div>
+<div class="msg" id="msg" aria-live="polite"><p>الميزان فاضي. ابدأي بأول شنطة.</p></div></div></div></section>
+
+<section id="words" style="background:var(--navy)"><div class="in"><h2>Words that travel</h2><p class="lead">Press a line to see the post it belongs to.</p><div class="words" id="wordbox"></div></div></section>
+
+<section id="feed" style="background:var(--violet)"><div class="in"><h2>In the feed</h2><p class="lead">Scroll inside the phone.</p><div class="phone"><div class="scr" id="scr"><header>almatar</header></div></div></div></section>
+
+<section id="colour"><div class="in"><h2>Colour</h2><p class="lead" id="copied">Click a colour to copy its code.</p><div class="sws" id="sws"></div></div></section>
+
+<section style="background:var(--navy);text-align:center"><div class="in"><h2 dir="rtl" style="color:var(--sun)">السفر مع جوك</h2><button class="btn" id="top">Back to the start</button><p style="opacity:.7">Portfolio case study of a social media campaign. This is not an official almatar website.</p></div></section>
+
+<dialog id="box" aria-label="Full size design"><img id="big" alt=""><div class="ctl"><button class="btn alt" id="prev">Previous</button><button class="btn" id="close">Close</button><button class="btn alt" id="next">Next</button></div></dialog>
+
+<script>
+const $=s=>document.querySelector(s),el=(t,p={})=>Object.assign(document.createElement(t),p);
+const posts=[['scale','عروض وخدمات','فرق الوزن'],['bed','Stays','راحتك معنا'],['app','App','بضغطة زر'],['door','Flights','السفر مع جوك'],['confirm','App','حجزك بخير'],['offer','Offers','خصم الراجحي']];
+posts[0][1]='Flights';
+let list=[],at=0;
+const box=$('#box'),show=i=>{at=(i+list.length)%list.length;$('#big').src='img/'+list[at]+'.jpg';$('#big').alt=list[at]};
+const open=(n,l)=>{list=l||posts.map(p=>p[0]);show(list.indexOf(n));if(!box.open)box.showModal()};
+$('#prev').onclick=()=>show(at-1);$('#next').onclick=()=>show(at+1);$('#close').onclick=()=>box.close();
+box.onclick=e=>{if(e.target===box)box.close()};
+addEventListener('keydown',e=>{if(box.open){if(e.key==='ArrowRight')show(at+1);if(e.key==='ArrowLeft')show(at-1)}});
+function pills(host,names,fn){names.forEach((n,i)=>{const b=el('button',{textContent:n});b.setAttribute('aria-pressed',!i);b.onclick=()=>{[...host.children].forEach(c=>c.setAttribute('aria-pressed',c===b));fn(i,n)};host.append(b)})}
+function grid(f){const g=$('#grid');g.textContent='';const s=posts.filter(p=>f==='All'||p[1]===f);s.forEach(p=>{const b=el('button',{className:'card'});b.append(el('img',{src:`img/${p[0]}.jpg`,alt:p[2]}));b.onclick=()=>open(p[0],s.map(x=>x[0]));g.append(b)})}
+pills($('#filters'),['All','Flights','Stays','App','Offers'],(i,n)=>grid(n));grid('All');
+let kv='kv1';const kvs=['kv1','kv2','kv3'];
+pills($('#kvtabs'),['On board','By the pool','In the room'],i=>{kv=kvs[i];const n=el('img',{id:'kvimg',src:`img/${kv}.jpg`,alt:'Key visual'});$('#kvimg').replaceWith(n)});
+$('#stage').onclick=()=>open(kv,kvs);
+const layers=[['Logo','Top left on every post',[3,4,29,7]],['Headline','Coral opens, yellow lands',[61,9,37,23]],['Hero','One person, one clear action',[5,30,72,58]],['Footer','Contacts and store badges',[3,88,94,9]]];
+const spot=$('#spot'),put=([x,y,w,h])=>Object.assign(spot.style,{left:x+'%',top:y+'%',width:w+'%',height:h+'%'});
+layers.forEach(([t,d,z],i)=>{const b=el('button');b.append(el('b',{textContent:t}),d);b.setAttribute('aria-pressed',!i);b.onclick=()=>{document.querySelectorAll('#layers button').forEach(c=>c.setAttribute('aria-pressed',c===b));put(z)};$('#layers').append(b)});put(layers[0][2]);
+const bags=[[78,32.5,'var(--coral)'],[66,28.2,'var(--sun)'],[54,21,'#4b3a8f'],[42,17,'var(--cloud)']];let n=0,kg=0;
+const lcd=()=>$('#lcd').textContent=kg.toFixed(2)+' kg';
+$('#add').onclick=()=>{if(n>=bags.length)return;const [w,k,c]=bags[n++];kg+=k;const d=el('div',{className:'bag'});d.style.width=w+'%';d.style.background=c;$('#bags').append(d);lcd();
+ if(n===3){const m=$('#msg');m.textContent='';m.append(el('img',{src:'img/h_scale.png',alt:'ما عليك، المطار يشيل عنك'}))}
+ $('#add').disabled=n>=bags.length};
+$('#reset').onclick=()=>{n=0;kg=0;$('#bags').textContent='';lcd();$('#add').disabled=false;$('#msg').innerHTML='<p>الميزان فاضي. ابدأي بأول شنطة.</p>'};
+['door','bed','app','confirm','scale'].forEach(w=>{const b=el('button');b.append(el('img',{src:`img/h_${w}.png`,alt:posts.find(p=>p[0]===w)[2]}));b.onclick=()=>open(w);$('#wordbox').append(b)});
+posts.forEach(p=>{const b=el('button');b.append(el('img',{src:`img/${p[0]}.jpg`,alt:p[2]}));b.onclick=()=>open(p[0]);$('#scr').append(b)});
+[['Night navy','#2D3361','#fff'],['Coral','#EC5F78','#fff'],['Sunny yellow','#F6C945','#2D3361'],['Violet','#6E5BB0','#fff'],['Cloud','#F7F4EE','#2D3361']].forEach(([t,c,f])=>{const b=el('button');b.style.cssText=`background:${c};color:${f};border:2px solid #ffffff33`;b.append(t,el('span',{textContent:c}));b.onclick=()=>{const ok=()=>$('#copied').textContent='Copied '+c,no=()=>$('#copied').textContent=t+': '+c;navigator.clipboard?navigator.clipboard.writeText(c).then(ok,no):no()};$('#sws').append(b)});
+$('#top').onclick=()=>$('#hero').scrollIntoView();
+const hero=$('#hero'),hi=hero.querySelector('img');
+hero.onpointermove=e=>{const r=hero.getBoundingClientRect();hi.style.transform=`scale(1.03) translate(${(.5-(e.clientX-r.left)/r.width)*16}px,${(.5-(e.clientY-r.top)/r.height)*12}px)`};
+hero.onpointerleave=()=>hi.style.transform='';
+hero.insertAdjacentHTML('beforeend','<svg class="plane" viewBox="0 0 24 24" aria-hidden="true"><path transform="rotate(90 12 12)" d="M21 16v-2l-8-5V3.5a1.5 1.5 0 0 0-3 0V9l-8 5v2l8-2.5V19l-2 1.500V22l3.500-1 3.500 1v-1.500L13 19v-5.500z"/></svg>');
+document.querySelectorAll('section:not(:last-of-type)').forEach(s=>{const nx=s.nextElementSibling;if(!nx||nx.tagName!=='SECTION')return;const c=nx.id==='anatomy'?'#f7f4ee':getComputedStyle(nx).backgroundColor;const fill=c==='rgba(0, 0, 0, 0)'?'#12163a':c;
+ let d='M0 46V23';for(let x=0;x<2400;x+=150)d+=` q37.5 -20 75 0 t75 0`;s.insertAdjacentHTML('beforeend',`<svg class="wave" viewBox="0 0 2400 46" preserveAspectRatio="none" aria-hidden="true"><path fill="${fill}" d="${d}V46Z"/></svg>`)});
+</script>
+
+</body></html>
